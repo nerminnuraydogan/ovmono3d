@@ -1,0 +1,316 @@
+[12/05 20:12:31] cubercnn.data.datasets INFO: Loaded 1487 images in Omni3D format from datasets/Omni3D_unidepth/SUNRGBD_test_novel.json
+[12/05 20:12:32] cubercnn.data.datasets INFO: Filtered out 0/1487 images without valid annotations
+[12/05 20:12:45] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Preparing results for COCO format ...
+[12/05 20:12:49] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Saving results to /ovmono3d/outputs/eval/reeval_novel/SUNRGBD_test_novel/omni_instances_results.json
+[12/05 20:13:01] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluating predictions with official COCO API...
+[12/05 20:13:54] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluation results for bbox in 2D mode: 
+|   AP   |  AP50  |  AP75  |  AP95  |  APs   |  APm   |  APl   |  AR1   |  AR10  |  AR100  |
+|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:------:|:-------:|
+| 21.647 | 59.401 | 11.982 | 0.016  | 30.000 | 14.139 | 25.016 | 16.702 | 30.160 | 37.258  |
+[12/05 20:13:54] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Per-category bbox AP/AR in 2D mode: 
+| category          | metric   | category          | metric   |
+|:------------------|:---------|:------------------|:---------|
+| dresser (AP)      | 29.333   | dresser (AR)      | 48.421   |
+| board (AP)        | 36.286   | board (AR)        | 52.745   |
+| kitchen pan (AP)  | 7.233    | kitchen pan (AR)  | 22.059   |
+| microwave (AP)    | 33.168   | microwave (AR)    | 42.909   |
+| tissues (AP)      | 8.682    | tissues (AR)      | 21.549   |
+| printer (AP)      | 31.647   | printer (AR)      | 44.082   |
+| monitor (AP)      | 21.270   | monitor (AR)      | 38.344   |
+| podium (AP)       | 46.450   | podium (AR)       | 57.179   |
+| cart (AP)         | 37.497   | cart (AR)         | 51.500   |
+| computer (AP)     | 17.542   | computer (AR)     | 34.015   |
+| drawers (AP)      | 22.331   | drawers (AR)      | 42.167   |
+| potted plant (AP) | 12.177   | potted plant (AR) | 32.043   |
+| painting (AP)     | 35.759   | painting (AR)     | 50.565   |
+| bag (AP)          | 15.662   | bag (AR)          | 29.665   |
+| tray (AP)         | 17.055   | tray (AR)         | 33.115   |
+| keyboard (AP)     | 14.630   | keyboard (AR)     | 36.644   |
+| rack (AP)         | 13.292   | rack (AR)         | 26.833   |
+| phone (AP)        | 5.839    | phone (AR)        | 22.143   |
+| toys (AP)         | 11.275   | toys (AR)         | 27.778   |
+| soundsystem (AP)  | 15.806   | soundsystem (AR)  | 31.395   |
+[12/05 20:13:54] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluation results for bbox in 3D mode: 
+|   AP   |  AP15  |  AP25  |  AP50  |  APn   |  APm  |  APf  |  AR1   |  AR10  |  AR100  |  overall_NHD  |  disent_xy_NHD  |  disent_z_NHD  |  disent_dimensions_NHD  |  disent_pose_NHD  |  overall_IoU3D  |  disent_xy_IoU3D  |  disent_z_IoU3D  |  disent_dimensions_IoU3D  |  disent_pose_IoU3D  |
+|:------:|:------:|:------:|:------:|:------:|:-----:|:-----:|:------:|:------:|:-------:|:-------------:|:---------------:|:--------------:|:-----------------------:|:-----------------:|:---------------:|:-----------------:|:----------------:|:-------------------------:|:-------------------:|
+| 25.088 | 38.923 | 24.473 | 4.407  | 25.088 |  nan  |  nan  | 20.076 | 36.508 | 46.899  |     5.042     |      2.226      |     3.999      |          0.899          |       0.526       |      0.194      |       0.458       |      0.280       |           0.475           |        0.703        |
+[12/05 20:13:54] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Some metrics cannot be computed and is shown as NaN.
+[12/05 20:13:54] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Per-category bbox AP/AR in 3D mode: 
+| category          | metric   | category          | metric   |
+|:------------------|:---------|:------------------|:---------|
+| dresser (AP)      | 36.779   | dresser (AR)      | 67.697   |
+| board (AP)        | 9.821    | board (AR)        | 26.928   |
+| kitchen pan (AP)  | 20.090   | kitchen pan (AR)  | 43.235   |
+| microwave (AP)    | 48.775   | microwave (AR)    | 70.909   |
+| tissues (AP)      | 18.300   | tissues (AR)      | 41.831   |
+| printer (AP)      | 35.950   | printer (AR)      | 57.211   |
+| monitor (AP)      | 13.930   | monitor (AR)      | 43.142   |
+| podium (AP)       | 62.178   | podium (AR)       | 79.487   |
+| cart (AP)         | 54.004   | cart (AR)         | 75.250   |
+| computer (AP)     | 13.791   | computer (AR)     | 38.864   |
+| drawers (AP)      | 57.212   | drawers (AR)      | 78.667   |
+| potted plant (AP) | 6.073    | potted plant (AR) | 23.763   |
+| painting (AP)     | 6.307    | painting (AR)     | 28.249   |
+| bag (AP)          | 24.004   | bag (AR)          | 41.899   |
+| tray (AP)         | 15.814   | tray (AR)         | 38.689   |
+| keyboard (AP)     | 12.500   | keyboard (AR)     | 30.479   |
+| rack (AP)         | 15.868   | rack (AR)         | 37.667   |
+| phone (AP)        | 11.369   | phone (AR)        | 30.952   |
+| toys (AP)         | 21.303   | toys (AR)         | 42.361   |
+| soundsystem (AP)  | 17.687   | soundsystem (AR)  | 40.698   |
+[12/05 20:13:55] cubercnn.evaluation.omni3d_evaluation_v2 INFO: 
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.216
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.594
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.120
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.95      | area=   all | maxDets=100 ] = 0.000
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.300
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.141
+SUNRGBD_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.250
+SUNRGBD_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.167
+SUNRGBD_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.302
+SUNRGBD_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.373
+SUNRGBD_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.500
+SUNRGBD_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.315
+SUNRGBD_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.384
+[12/05 20:13:55] cubercnn.evaluation.omni3d_evaluation_v2 INFO: 
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=   all | maxDets=100 ] = 0.251
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.15      | depth=   all | maxDets=100 ] = 0.389
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.25      | depth=   all | maxDets=100 ] = 0.245
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.50      | depth=   all | maxDets=100 ] = 0.044
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=  near | maxDets=100 ] = 0.251
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=medium | maxDets=100 ] = -1.000
+SUNRGBD_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=   far | maxDets=100 ] = -1.000
+SUNRGBD_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets=  1 ] = 0.201
+SUNRGBD_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets= 10 ] = 0.365
+SUNRGBD_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets=100 ] = 0.469
+SUNRGBD_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=  near | maxDets=100 ] = 0.469
+SUNRGBD_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=medium | maxDets=100 ] = -1.000
+SUNRGBD_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   far | maxDets=100 ] = -1.000
+Average Disentangled NHD Metrics:
+  overall: 5.0415
+  xy: 2.2265
+  z: 3.9988
+  dimensions: 0.8988
+  pose: 0.5262
+
+Average Disentangled IoU3D Metrics:
+  overall: 0.1938
+  xy: 0.4582
+  z: 0.2799
+  dimensions: 0.4751
+  pose: 0.7033
+
+[12/05 20:13:55] cubercnn.vis.logperf INFO: Performance for each of 20 categories on SUNRGBD_test_novel:
+[36m|  category   | AP2D    | AP3D    | AR2D    | AR3D    |   category   | AP2D    | AP3D    | AR2D    | AR3D    |
+|:-----------:|:--------|:--------|:--------|:--------|:------------:|:--------|:--------|:--------|:--------|
+|   monitor   | 21.2697 | 13.9302 | 38.3439 | 43.1423 |     bag      | 15.6619 | 24.004  | 29.6648 | 41.8994 |
+|   dresser   | 29.3328 | 36.7785 | 48.4211 | 67.6974 |    board     | 36.2865 | 9.82137 | 52.7451 | 26.9281 |
+|   printer   | 31.6472 | 35.9496 | 44.0816 | 57.2109 |   keyboard   | 14.6298 | 12.5003 | 36.6438 | 30.4795 |
+|  painting   | 35.7587 | 6.30698 | 50.565  | 28.2486 |   drawers    | 22.3311 | 57.2124 | 42.1667 | 78.6667 |
+|  microwave  | 33.1684 | 48.7753 | 42.9091 | 70.9091 |   computer   | 17.5422 | 13.7909 | 34.0152 | 38.8636 |
+| kitchen pan | 7.23253 | 20.0899 | 22.0588 | 43.2353 | potted plant | 12.1766 | 6.07253 | 32.043  | 23.7634 |
+|   tissues   | 8.68225 | 18.2997 | 21.5493 | 41.831  |     rack     | 13.2918 | 15.8676 | 26.8333 | 37.6667 |
+|    tray     | 17.0547 | 15.8139 | 33.1148 | 38.6885 |     toys     | 11.2753 | 21.3035 | 27.7778 | 42.3611 |
+|    phone    | 5.83867 | 11.3687 | 22.1429 | 30.9524 |    podium    | 46.4496 | 62.1783 | 57.1795 | 79.4872 |
+|    cart     | 37.4974 | 54.0039 | 51.5    | 75.25   | soundsystem  | 15.8064 | 17.6867 | 31.3953 | 40.6977 |
+|             |         |         |         |         |              |         |         |         |         |[0m
+[12/05 20:13:56] cubercnn.data.datasets INFO: Loaded 101 images in Omni3D format from datasets/Omni3D_unidepth/ARKitScenes_test_novel.json
+[12/05 20:13:56] cubercnn.data.datasets INFO: Filtered out 0/101 images without valid annotations
+[12/05 20:13:56] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Preparing results for COCO format ...
+[12/05 20:13:56] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Saving results to /ovmono3d/outputs/eval/reeval_novel/ARKitScenes_test_novel/omni_instances_results.json
+[12/05 20:13:56] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluating predictions with official COCO API...
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluation results for bbox in 2D mode: 
+|   AP   |  AP50  |  AP75  |  AP95  |  APs  |  APm  |  APl   |  AR1   |  AR10  |  AR100  |
+|:------:|:------:|:------:|:------:|:-----:|:-----:|:------:|:------:|:------:|:-------:|
+| 17.886 | 51.577 | 9.446  | 0.010  |  nan  |  nan  | 17.886 | 28.515 | 47.624 | 47.624  |
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Some metrics cannot be computed and is shown as NaN.
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Per-category bbox AP/AR in 2D mode: 
+| category       | metric   | category       | metric   |
+|:---------------|:---------|:---------------|:---------|
+| fireplace (AP) | 17.886   | fireplace (AR) | 47.624   |
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluation results for bbox in 3D mode: 
+|   AP   |  AP15  |  AP25  |  AP50  |  APn   |  APm  |  APf  |  AR1   |  AR10  |  AR100  |  overall_NHD  |  disent_xy_NHD  |  disent_z_NHD  |  disent_dimensions_NHD  |  disent_pose_NHD  |  overall_IoU3D  |  disent_xy_IoU3D  |  disent_z_IoU3D  |  disent_dimensions_IoU3D  |  disent_pose_IoU3D  |
+|:------:|:------:|:------:|:------:|:------:|:-----:|:-----:|:------:|:------:|:-------:|:-------------:|:---------------:|:--------------:|:-----------------------:|:-----------------:|:---------------:|:-----------------:|:----------------:|:-------------------------:|:-------------------:|
+| 19.765 | 32.725 | 14.340 | 0.000  | 19.765 |  nan  |  nan  | 33.861 | 42.178 | 42.178  |     1.317     |      0.464      |     0.548      |          1.020          |       0.172       |      0.275      |       0.674       |      0.532       |           0.427           |        0.788        |
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Some metrics cannot be computed and is shown as NaN.
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Per-category bbox AP/AR in 3D mode: 
+| category       | metric   | category       | metric   |
+|:---------------|:---------|:---------------|:---------|
+| fireplace (AP) | 19.765   | fireplace (AR) | 42.178   |
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: 
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.179
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.516
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.094
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.95      | area=   all | maxDets=100 ] = 0.000
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.179
+ARKitScenes_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.285
+ARKitScenes_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.476
+ARKitScenes_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.476
+ARKitScenes_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.476
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: 
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=   all | maxDets=100 ] = 0.198
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.15      | depth=   all | maxDets=100 ] = 0.327
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.25      | depth=   all | maxDets=100 ] = 0.143
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.50      | depth=   all | maxDets=100 ] = 0.000
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=  near | maxDets=100 ] = 0.198
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=medium | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=   far | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets=  1 ] = 0.339
+ARKitScenes_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets= 10 ] = 0.422
+ARKitScenes_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets=100 ] = 0.422
+ARKitScenes_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=  near | maxDets=100 ] = 0.422
+ARKitScenes_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=medium | maxDets=100 ] = -1.000
+ARKitScenes_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   far | maxDets=100 ] = -1.000
+Average Disentangled NHD Metrics:
+  overall: 1.3167
+  xy: 0.4639
+  z: 0.5479
+  dimensions: 1.0196
+  pose: 0.1721
+
+Average Disentangled IoU3D Metrics:
+  overall: 0.2754
+  xy: 0.6742
+  z: 0.5315
+  dimensions: 0.4273
+  pose: 0.7877
+
+[12/05 20:13:57] cubercnn.vis.logperf INFO: Performance for each of 1 categories on ARKitScenes_test_novel:
+[36m|  category  | AP2D    | AP3D    | AR2D    | AR3D    |  category  |  AP2D  |  AP3D  |  AR2D  |  AR3D  |
+|:----------:|:--------|:--------|:--------|:--------|:----------:|:------:|:------:|:------:|:------:|
+| fireplace  | 17.8857 | 19.7654 | 47.6238 | 42.1782 |            |        |        |        |        |[0m
+[12/05 20:13:57] cubercnn.data.datasets INFO: Loaded 149 images in Omni3D format from datasets/Omni3D_unidepth/KITTI_test_novel.json
+[12/05 20:13:57] cubercnn.data.datasets INFO: Filtered out 0/149 images without valid annotations
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Preparing results for COCO format ...
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Saving results to /ovmono3d/outputs/eval/reeval_novel/KITTI_test_novel/omni_instances_results.json
+[12/05 20:13:57] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluating predictions with official COCO API...
+[12/05 20:13:59] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluation results for bbox in 2D mode: 
+|   AP   |  AP50  |  AP75  |  AP95  |  APs  |  APm   |  APl   |  AR1   |  AR10  |  AR100  |
+|:------:|:------:|:------:|:------:|:-----:|:------:|:------:|:------:|:------:|:-------:|
+| 20.822 | 45.890 | 11.080 | 0.034  | 2.129 | 38.973 | 16.282 | 31.758 | 34.000 | 34.000  |
+[12/05 20:13:59] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Per-category bbox AP/AR in 2D mode: 
+| category   | metric   | category   | metric   |
+|:-----------|:---------|:-----------|:---------|
+| tram (AP)  | 20.822   | tram (AR)  | 34.000   |
+[12/05 20:13:59] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Evaluation results for bbox in 3D mode: 
+|  AP   |  AP15  |  AP25  |  AP50  |  APn  |  APm   |  APf  |  AR1   |  AR10  |  AR100  |  overall_NHD  |  disent_xy_NHD  |  disent_z_NHD  |  disent_dimensions_NHD  |  disent_pose_NHD  |  overall_IoU3D  |  disent_xy_IoU3D  |  disent_z_IoU3D  |  disent_dimensions_IoU3D  |  disent_pose_IoU3D  |
+|:-----:|:------:|:------:|:------:|:-----:|:------:|:-----:|:------:|:------:|:-------:|:-------------:|:---------------:|:--------------:|:-----------------------:|:-----------------:|:---------------:|:-----------------:|:----------------:|:-------------------------:|:-------------------:|
+| 8.634 | 13.071 | 5.559  | 0.069  |  nan  | 20.963 | 5.432 | 18.000 | 18.364 | 18.364  |     3.947     |      0.612      |     3.839      |          2.164          |       0.273       |      0.092      |       0.322       |      0.231       |           0.356           |        0.589        |
+[12/05 20:13:59] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Some metrics cannot be computed and is shown as NaN.
+[12/05 20:13:59] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Per-category bbox AP/AR in 3D mode: 
+| category   | metric   | category   | metric   |
+|:-----------|:---------|:-----------|:---------|
+| tram (AP)  | 8.634    | tram (AR)  | 18.364   |
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: 
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.208
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50      | area=   all | maxDets=100 ] = 0.459
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.75      | area=   all | maxDets=100 ] = 0.111
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.95      | area=   all | maxDets=100 ] = 0.000
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.021
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.390
+KITTI_test_novel iter=final mode=2D  Average Precision  (AP) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.163
+KITTI_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=  1 ] = 0.318
+KITTI_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets= 10 ] = 0.340
+KITTI_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=   all | maxDets=100 ] = 0.340
+KITTI_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area= small | maxDets=100 ] = 0.450
+KITTI_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area=medium | maxDets=100 ] = 0.445
+KITTI_test_novel iter=final mode=2D  Average Recall     (AR) @[ IoU=0.50:0.95 | area= large | maxDets=100 ] = 0.219
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: 
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=   all | maxDets=100 ] = 0.086
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.15      | depth=   all | maxDets=100 ] = 0.131
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.25      | depth=   all | maxDets=100 ] = 0.056
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.50      | depth=   all | maxDets=100 ] = 0.001
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=  near | maxDets=100 ] = -1.000
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=medium | maxDets=100 ] = 0.210
+KITTI_test_novel iter=final mode=3D  Average Precision  (AP) @[ IoU=0.05:0.50 | depth=   far | maxDets=100 ] = 0.054
+KITTI_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets=  1 ] = 0.180
+KITTI_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets= 10 ] = 0.184
+KITTI_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   all | maxDets=100 ] = 0.184
+KITTI_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=  near | maxDets=100 ] = -1.000
+KITTI_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=medium | maxDets=100 ] = 0.277
+KITTI_test_novel iter=final mode=3D  Average Recall     (AR) @[ IoU=0.05:0.50 | depth=   far | maxDets=100 ] = 0.135
+Average Disentangled NHD Metrics:
+  overall: 3.9469
+  xy: 0.6116
+  z: 3.8393
+  dimensions: 2.1642
+  pose: 0.2728
+
+Average Disentangled IoU3D Metrics:
+  overall: 0.0925
+  xy: 0.3222
+  z: 0.2311
+  dimensions: 0.3564
+  pose: 0.5886
+
+[12/05 20:14:00] cubercnn.vis.logperf INFO: Performance for each of 1 categories on KITTI_test_novel:
+[36m|  category  | AP2D    | AP3D    | AR2D   | AR3D    |  category  |  AP2D  |  AP3D  |  AR2D  |  AR3D  |
+|:----------:|:--------|:--------|:-------|:--------|:----------:|:------:|:------:|:------:|:------:|
+|    tram    | 20.8223 | 8.63353 | 34     | 18.3636 |            |        |        |        |        |[0m
+[12/05 20:14:00] cubercnn.vis.logperf INFO: Performance for each of 22 categories on <Concat>:
+[36m|  category   | AP2D    | AP3D    | AR2D    | AR3D    |   category   | AP2D    | AP3D    | AR2D    | AR3D    |
+|:-----------:|:--------|:--------|:--------|:--------|:------------:|:--------|:--------|:--------|:--------|
+|   monitor   | 21.2697 | 13.9302 | 38.3439 | 43.1423 |     bag      | 15.6619 | 24.004  | 29.6648 | 41.8994 |
+|   dresser   | 29.3328 | 36.7785 | 48.4211 | 67.6974 |    board     | 36.2865 | 9.82137 | 52.7451 | 26.9281 |
+|   printer   | 31.6472 | 35.9496 | 44.0816 | 57.2109 |   keyboard   | 14.6298 | 12.5003 | 36.6438 | 30.4795 |
+|  painting   | 35.7587 | 6.30698 | 50.565  | 28.2486 |   drawers    | 22.3311 | 57.2124 | 42.1667 | 78.6667 |
+|  microwave  | 33.1684 | 48.7753 | 42.9091 | 70.9091 |   computer   | 17.5422 | 13.7909 | 34.0152 | 38.8636 |
+| kitchen pan | 7.23253 | 20.0899 | 22.0588 | 43.2353 | potted plant | 12.1766 | 6.07253 | 32.043  | 23.7634 |
+|   tissues   | 8.68225 | 18.2997 | 21.5493 | 41.831  |     rack     | 13.2918 | 15.8676 | 26.8333 | 37.6667 |
+|    tray     | 17.0547 | 15.8139 | 33.1148 | 38.6885 |     toys     | 11.2753 | 21.3035 | 27.7778 | 42.3611 |
+|    phone    | 5.83867 | 11.3687 | 22.1429 | 30.9524 |    podium    | 46.4496 | 62.1783 | 57.1795 | 79.4872 |
+|    cart     | 37.4974 | 54.0039 | 51.5    | 75.25   | soundsystem  | 15.8064 | 17.6867 | 31.3953 | 40.6977 |
+|  fireplace  | 17.8857 | 19.7654 | 47.6238 | 42.1782 |     tram     | 20.8223 | 8.63353 | 34      | 18.3636 |
+|             |         |         |         |         |              |         |         |         |         |[0m
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Easy Novel Categories: {'tram', 'painting', 'cart', 'podium', 'printer', 'board', 'microwave', 'tray'}
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Hard Novel Categories: {'phone', 'fireplace', 'monitor', 'dresser', 'keyboard', 'computer', 'rack', 'potted plant', 'kitchen pan', 'soundsystem', 'bag', 'drawers', 'tissues', 'toys'}
+[12/05 20:14:00] cubercnn.vis.logperf INFO: Novel Categories Evaluation Results on Easy and Hard subsets:
++------------+--------+--------+--------+--------+
+| Subset     |   AP2D |   AP3D |   AR2D |   AR3D |
++============+========+========+========+========+
+| Easy Novel |  32.34 |  30.19 |  45.76 |  49.39 |
++------------+--------+--------+--------+--------+
+| Hard Novel |  15.21 |  20.62 |  32.91 |  43.1  |
++------------+--------+--------+--------+--------+
+[12/05 20:14:00] cubercnn.vis.logperf INFO: Per-dataset performance analysis on test set:
+[36m+------------------------+----------+---------+---------+-----------+-----------+-----------+----------+----------+----------+---------+---------+
+|        Dataset         |  #iters  | AP2D    | AP3D    | AP3D@15   | AP3D@25   | AP3D@50   | AP3D-N   | AP3D-M   | AP3D-F   | AR2D    | AR3D    |
++========================+==========+=========+=========+===========+===========+===========+==========+==========+==========+=========+=========+
+|   SUNRGBD_test_novel   |  final   | 21.6467 | 25.0877 | 38.9234   | 24.4735   | 4.4074    | 25.0877  | nan      | nan      | 37.2575 | 46.8989 |
++------------------------+----------+---------+---------+-----------+-----------+-----------+----------+----------+----------+---------+---------+
+| ARKitScenes_test_novel |  final   | 17.8857 | 19.7654 | 32.7247   | 14.3396   | 0         | 19.7654  | nan      | nan      | 47.6238 | 42.1782 |
++------------------------+----------+---------+---------+-----------+-----------+-----------+----------+----------+----------+---------+---------+
+|    KITTI_test_novel    |  final   | 20.8223 | 8.63353 | 13.0712   | 5.55914   | 0.0694806 | nan      | 20.9628  | 5.43238  | 34      | 18.3636 |
++------------------------+----------+---------+---------+-----------+-----------+-----------+----------+----------+----------+---------+---------+
+|        <Concat>        |  final   | 21.4383 | 24.0979 | 37.4666   | 23.1531   | 4.00988   | 24.8343  | 20.9628  | 5.43238  | 37.5807 | 45.3873 |
++------------------------+----------+---------+---------+-----------+-----------+-----------+----------+----------+----------+---------+---------+[0m
+[12/05 20:14:00] cubercnn.vis.logperf INFO: Performance on Omni3D:
+[35m+------------------------+----------+---------+---------+---------+---------+
+|        Dataset         |  #iters  | AP2D    | AP3D    | AR2D    | AR3D    |
++========================+==========+=========+=========+=========+=========+
+|   SUNRGBD_test_novel   |  final   | 21.6467 | 25.0877 | 37.2575 | 46.8989 |
++------------------------+----------+---------+---------+---------+---------+
+| ARKitScenes_test_novel |  final   | 17.8857 | 19.7654 | 47.6238 | 42.1782 |
++------------------------+----------+---------+---------+---------+---------+
+|    KITTI_test_novel    |  final   | 20.8223 | 8.63353 | 34      | 18.3636 |
++------------------------+----------+---------+---------+---------+---------+
+|       Omni3D_Out       |  final   | nan     | nan     | nan     | nan     |
++------------------------+----------+---------+---------+---------+---------+
+|       Omni3D_In        |  final   | nan     | nan     | nan     | nan     |
++------------------------+----------+---------+---------+---------+---------+
+|         Omni3D         |  final   | nan     | nan     | nan     | nan     |
++------------------------+----------+---------+---------+---------+---------+[0m
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Overall NHD: 4.8296003341674805
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled XY NHD: 2.0720956325531006
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled  Z NHD: 3.8445746898651123
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled Dimensions NHD: 0.966320812702179
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled Pose NHD: 0.49869269132614136
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Overall IoU3D: 0.19221968948841095
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled XY IoU3D: 0.4606515169143677
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled  Z IoU3D: 0.28812164068222046
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled Dimensions IoU3D: 0.4672464430332184
+[12/05 20:14:00] cubercnn.evaluation.omni3d_evaluation_v2 INFO: Disentangled Pose IoU3D: 0.7011800408363342
